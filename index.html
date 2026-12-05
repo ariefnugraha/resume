@@ -3,9 +3,9 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="I'm Arief, a UI/UX Designer and UI Engineer with 4 years of experience across the media, finance, and CRM industries." />
-    <title>Arief UI/UX Designer</title>
-    <link rel="icon" type="image/x-icon" href="./assets/img/logo.ico" />
+    <meta name="description" content="Portfolio of Muhammad Arief Nugraha, a Jakarta-based UI/UX Designer and UI Engineer. See case studies on Prambors, Transjakarta, and UOB, then get in touch." />
+    <title>Muhammad Arief Nugraha | UI/UX Designer &amp; UI Engineer</title>
+    <link rel="icon" type="image/webp" href="./assets/img/design/logo.webp" />
     <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=satoshi@700,400&display=swap" />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" />
     <link rel="stylesheet" href="./css/style.css" />
@@ -98,7 +98,7 @@
           <div class="flex flex-col gap-4">
             <div>
               <h3>Redesigning Prambors App</h3>
-              <p class="project-info"><span>2021</span><img src="./assets/img/design/dot.svg" alt="" width="5" height="5" /><span>Mobile App</span></p>
+              <div class="project-info"><span>2021</span><div class="size-1 rounded-pill bg-primary-surface" aria-hidden="true"></div><span>Mobile App</span></div>
             </div>
             <p>Redesigning the Prambors app with a fresh interface and new features, from news and podcasts to videos and account management, to encourage more people to tune in through the app.</p>
             <button type="button" class="project-link cursor-pointer" data-dialog="case-prambors" aria-haspopup="dialog">View Case Study</button>
@@ -112,10 +112,10 @@
           <div class="flex flex-col gap-4">
             <div>
               <h3>Improve The Experience When Waiting For Transjakarta</h3>
-              <p class="project-info"><span>2024</span><img src="./assets/img/design/dot.svg" alt="" width="5" height="5" /><span>Mobile App</span></p>
+              <div class="project-info"><span>2024</span><div class="size-1 rounded-pill bg-primary-surface" aria-hidden="true"></div><span>Mobile App</span></div>
             </div>
             <p>Redesigning how TransJakarta riders wait at the shelter, adding a feature that shows whether the next bus is regular or women-only, so passengers know what's coming and don't miss the right bus.</p>
-            <a href="https://www.behance.net/arief_nugraha" target="_blank" rel="noopener" class="project-link">View Case Study</a>
+            <button type="button" class="project-link cursor-pointer" data-dialog="case-transjakarta" aria-haspopup="dialog">View Case Study</button>
           </div>
         </article>
         <article class="project">
@@ -126,10 +126,10 @@
           <div class="flex flex-col gap-4">
             <div>
               <h3>UOB Economy Outlook 2022</h3>
-              <p class="project-info"><span>2021</span><img src="./assets/img/design/dot.svg" alt="" width="5" height="5" /><span>Landing Page</span></p>
+              <div class="project-info"><span>2021</span><div class="size-1 rounded-pill bg-primary-surface" aria-hidden="true"></div><span>Landing Page</span></div>
             </div>
             <p>Designing an invitation-only landing page for UOB Economic Outlook 2022, helping management level guests in the banking industry register, watch the sessions, and read speaker insights.</p>
-            <a href="https://www.behance.net/arief_nugraha" target="_blank" rel="noopener" class="project-link">View Case Study</a>
+            <button type="button" class="project-link cursor-pointer" data-dialog="case-uob" aria-haspopup="dialog">View Case Study</button>
           </div>
         </article>
       </div>
@@ -168,9 +168,11 @@
             </div>
             <div class="job-detail">
               <ul>
-                <li>Slicing design into code with responsive design</li>
-                <li>Improving page speed by eliminating bugs and issues reported by Google Page Speed Insight</li>
-                <li>Fix bugs and issues found related to the layout or style of the website</li>
+                <li>Redesigned the landing page (layout, copywriting, and a shorter sign-up CTA), reducing bounce rate from 50% to 30%.</li>
+                <li>Designed UI for new features across the mobile app and CRM based on product and business requests, from wireframes to high-fidelity designs in Figma.</li>
+                <li>Fixed UI-related bugs to improve visual consistency and usability across products.</li>
+                <li>Collaborated with developers to turn designs into responsive, production-ready interfaces.</li>
+                <li>Helped automate customer follow-ups using n8n workflows, reducing the team’s manual workload.</li>
               </ul>
             </div>
           </div>
@@ -367,6 +369,113 @@
 <p>I learned how to build consistent light and dark modes, and I successfully applied both to the app. It showed me how important it is to keep the experience familiar when the appearance changes.</p>
 </section>
       </div>
+      </div>
+    </dialog>
+
+    <dialog id="case-transjakarta" class="case-dialog" aria-labelledby="case-transjakarta-title" data-lenis-prevent>
+      <div>
+      <header class="sticky top-0 z-10 flex items-center gap-2.5 border-b border-primary-border bg-white p-5">
+        <h2 id="case-transjakarta-title" class="flex-1 text-xl font-bold">Improve The Experience When Waiting For Transjakarta</h2>
+        <form method="dialog">
+          <button class="flex size-10 cursor-pointer items-center justify-center rounded-button bg-primary-surface" aria-label="Close">
+            <img src="./assets/img/design/prambors/close.svg" alt="" width="24" height="24" class="size-6" />
+          </button>
+        </form>
+      </header>
+      <img src="./assets/img/design/transjakarta/hero.webp" alt="Transjakarta bus type feature on two phones" width="2400" height="1154" loading="lazy" class="h-auto w-full" />
+<div class="mx-auto flex max-w-case flex-col gap-5 px-5 py-10 text-sm">
+<section class="case-block">
+<h3>Background</h3>
+<p>In July 2024, Transjakarta with Google Map create feature to track bus position in realtime. So we know when the bus coming to the shelter</p>
+</section>
+<section class="case-block">
+<h3>The Problem</h3>
+<p>TransJakarta operates regular and women-only buses, but passengers can't tell which type will arrive at their stop next.</p>
+<p>A man may wait 10 minutes, only to discover that the arriving bus is women-only and he can't board. He must then wait for another bus, still unsure whether it will be a regular bus or another women only service.</p>
+</section>
+<section class="case-block">
+<h3>Insights</h3>
+<ul><li>Neither Google Maps nor the TV display at the shelter provides any information about whether the arriving bus is a regular bus or a women-only bus.</li><li>Some people don’t know that Transjakarta has two types of bus</li></ul>
+</section>
+<section class="case-block">
+<h3>The Solutions</h3>
+<div class="flex flex-col items-center gap-6 sm:flex-row">
+<div class="relative w-51 shrink-0"><img src="./assets/img/design/transjakarta/phone.webp" alt="Bus type filter highlighted on the map screen" width="485" height="1024" loading="lazy" class="h-auto w-full" /><span aria-hidden="true" class="absolute border-4 border-highlight " style="left:4.9%;top:64.04%;width:89.71%;height:9.98%"></span></div>
+<div class="flex flex-1 flex-col gap-3"><h4>Bus Type Filter</h4><p>This feature offers three options: All Buses, Regular Buses, and Women Only Buses</p><p>For male passengers, the filter helps by hiding women-only buses from the results.</p><p>For female passengers, the filter makes it easy to see when a women-only bus is arriving, which is helpful for those who prefer to ride one.</p></div>
+</div>
+<div class="flex flex-col items-center gap-6 sm:flex-row">
+<div class="relative w-51 shrink-0"><img src="./assets/img/design/transjakarta/phone.webp" alt="Upcoming bus type labels highlighted" width="485" height="1024" loading="lazy" class="h-auto w-full" /><span aria-hidden="true" class="absolute border-4 border-highlight " style="left:4.9%;top:73.32%;width:33.33%;height:6.26%"></span><span aria-hidden="true" class="absolute border-4 border-highlight " style="left:4.9%;top:87.7%;width:33.33%;height:6.26%"></span></div>
+<div class="flex flex-1 flex-col gap-3"><h4>Upcoming Bus Type</h4><p>Each arriving bus comes with information about its type, so people waiting at the stop know what type of bus is coming</p></div>
+</div>
+<div class="flex flex-col items-center gap-6 sm:flex-row">
+<div class="relative w-51 shrink-0"><img src="./assets/img/design/transjakarta/phone.webp" alt="Bus icons highlighted on the map" width="485" height="1024" loading="lazy" class="h-auto w-full" /><span aria-hidden="true" class="absolute border-4 border-highlight rounded-pill" style="left:34.31%;top:16.47%;width:13.73%;height:6.5%"></span><span aria-hidden="true" class="absolute border-4 border-highlight rounded-pill" style="left:71.08%;top:4.87%;width:13.73%;height:6.5%"></span></div>
+<div class="flex flex-1 flex-col gap-3"><h4>Bus Colors</h4><p>On the map, bus icons are shown in different colors. Pink means a women-only bus, and blue means a regular bus</p></div>
+</div>
+</section>
+<section class="case-block">
+<h3>The Result</h3>
+<div><h4>For female passengers</h4><ul><li>Helps those who prefer riding the women-only bus, which is safer</li><li>Shows when the women-only bus is arriving</li></ul></div>
+<div><h4>For other passengers</h4><ul><li>Avoids waiting for another bus because the arriving one is a women only bus</li><li>Makes it possible to plan ahead, since the type of the arriving bus is now known</li></ul></div>
+</section>
+</div>
+      <img src="./assets/img/design/transjakarta/bus.webp" alt="Inside a Transjakarta bus" width="2400" height="1920" loading="lazy" class="aspect-[1200/438] w-full object-cover" />
+<div class="mx-auto flex max-w-case flex-col gap-5 px-5 py-10 text-sm">
+<section class="case-block">
+<h3>The Result</h3>
+<div><h4>For female passengers</h4><ul><li>Helps those who prefer riding the women-only bus, which is safer</li><li>Shows when the women-only bus is arriving</li></ul></div>
+<div><h4>For other passengers</h4><ul><li>Avoids waiting for another bus because the arriving one is a women only bus</li><li>Makes it possible to plan ahead, since the type of the arriving bus is now known</li></ul></div>
+</section>
+<section class="case-block">
+<h3>Design System</h3>
+<img src="./assets/img/design/transjakarta/design-system.webp" alt="Typography, colors, and icons" width="842" height="596" loading="lazy" class="h-auto w-full" />
+</section>
+</div>
+      </div>
+    </dialog>
+
+    <dialog id="case-uob" class="case-dialog" aria-labelledby="case-uob-title" data-lenis-prevent>
+      <div>
+      <header class="sticky top-0 z-10 flex items-center gap-2.5 border-b border-primary-border bg-white p-5">
+        <h2 id="case-uob-title" class="flex-1 text-xl font-bold">UOB Economy Outlook 2022</h2>
+        <form method="dialog">
+          <button class="flex size-10 cursor-pointer items-center justify-center rounded-button bg-primary-surface" aria-label="Close">
+            <img src="./assets/img/design/prambors/close.svg" alt="" width="24" height="24" class="size-6" />
+          </button>
+        </form>
+      </header>
+      <img src="./assets/img/design/uob/hero.webp" alt="UOB Economic Outlook 2022 landing page on desktop and mobile" width="2400" height="1154" loading="lazy" class="h-auto w-full" />
+<div class="mx-auto flex max-w-case flex-col gap-5 px-5 py-10 text-sm">
+<section class="case-block">
+<h3>Background</h3>
+<p>In September 2021, UOB Indonesia held UOB Economic Outlook 2022, its annual economic seminar, virtually under the theme "Empowering the Indonesian Economy for Stronger Recovery". With the President and ministers among the speakers, the event needed a digital experience that let participants register, join the live sessions, and access economic insights easily from any device.</p>
+</section>
+<section class="case-block">
+<h3>Insights</h3>
+<p>UOB Economic Outlook 2022 was an invitation-only event, so every participant was a guest personally invited by UOB Indonesia. The target users were management-level professionals working in the banking industry, mostly over 30 years old.</p>
+<p>They are busy, used to formal and professional experiences, and have little patience for complicated flows. The experience had to feel exclusive, while keeping registration and joining the live session as simple as possible.</p>
+</section>
+<section class="case-block">
+<h3>The Design</h3>
+<img src="./assets/img/design/uob/design-top.webp" alt="Landing page: hero, about, and distinguished speakers" width="1200" height="1756" loading="lazy" class="h-auto w-full rounded-panel" />
+<div><h4>Hero Section</h4><ul><li>Uses the event theme "Empowering the Indonesian Economy for Stronger Recovery" as the main headline, so invited guests immediately know what the event is about</li><li>Shows the event name and date right below the headline, so guests can confirm the schedule at a glance</li><li>Combines UOB's deep blue with a rising red-bar illustration to signal economic recovery while keeping a formal, premium banking feel</li></ul></div>
+<div><h4>About</h4><ul><li>Places the event video next to the description, so guests can watch the session without leaving the page</li><li>Explains the event context, Indonesia's economy during the pandemic, in clear paragraphs that suit a management audience used to reading reports</li><li>Ends with a single "Watch Now" link as the one clear call to action</li></ul></div>
+<div><h4>Distinguished Speakers</h4><ul><li>Shows each speaker with a photo, name, and official title, so guests can recognize them quickly</li><li>Highlights high-profile speakers, from the President to ministers, to build credibility and reinforce the exclusive feel of the event</li><li>Uses a simple grid with generous spacing so the list stays easy to scan</li></ul></div>
+<img src="./assets/img/design/uob/design-bottom.webp" alt="Landing page: more speakers, videos, quotes, and UOB insights" width="1200" height="3780" loading="lazy" class="h-auto w-full rounded-panel" />
+<div><h4>Other Notable Speakers</h4><ul><li>Extends the speaker list beyond the government officials, adding UOB leadership and executives from banking, e-commerce, and other industries</li><li>Keeps the same photo, name, and title format as the first speaker section, so the page stays consistent as the list grows longer</li><li>Reinforces the exclusive feel of the event by showing how many senior industry figures were involved</li></ul></div>
+<div><h4>For More Videos</h4><ul><li>Surfaces two session recordings as cards with a thumbnail, session number, and title, so guests can quickly pick a topic to watch</li><li>Lets guests continue exploring event content after the main video, instead of leaving the page once they're done</li><li>Uses a simple two-column layout since there are only two sessions to show</li></ul></div>
+<div><h4>Quotes from Speakers</h4><ul><li>Pulls a direct quote from each speaker and pairs it with their photo, name, and title, so the insights feel personal rather than generic</li><li>Gives management-level guests a quick way to scan each speaker's key message without watching the full session</li><li>Uses a two-column grid so the long list of quotes stays easy to read instead of forming one long column</li></ul></div>
+<div><h4>UOB Insights</h4><ul><li>Closes the page with a related-content section, pointing guests to other UOB Insights articles about the economy and industry</li><li>Gives busy management-level guests a reason to return to the site after the event, instead of the page being a dead end</li><li>Pairs a visual with a short text and a "disini" link, keeping the same simple pattern used for the "Watch Now" call to action earlier on the page</li></ul></div>
+</section>
+<section class="case-block">
+<h3>Mobile Version</h3>
+<img src="./assets/img/design/uob/mobile.webp" alt="Mobile version of the landing page" width="814" height="4096" loading="lazy" class="h-auto w-full rounded-panel" />
+</section>
+<section class="case-block">
+<h3>The Result</h3>
+<p>This landing page went live to support UOB Economic Outlook 2022, giving invited guests a single place to see the agenda, watch the sessions, and read speaker insights.</p>
+<p>The live version can be viewed here: <a href="https://www.uob.co.id/about/connectivity/economic-outlook/2022.page" target="_blank" rel="noopener" class="break-all text-primary-main underline">uob.co.id/about/connectivity/economic-outlook/2022.page</a></p>
+</section>
+</div>
       </div>
     </dialog>
 
