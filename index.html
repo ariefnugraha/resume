@@ -2,206 +2,440 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
-      content="Hi, my name is Arief. I'm UI/UX Designer with 3 years experience"
-    />
+    <meta name="description" content="I'm Arief, a UI/UX Designer and UI Engineer with 4 years of experience across the media, finance, and CRM industries." />
     <title>Arief UI/UX Designer</title>
     <link rel="icon" type="image/x-icon" href="./assets/img/logo.ico" />
-    <link
-      href="https://api.fontshare.com/v2/css?f[]=satoshi@900,700,500,400&display=swap"
-      rel="stylesheet"
-    />
+    <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=satoshi@700,400&display=swap" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" />
     <link rel="stylesheet" href="./css/style.css" />
   </head>
 
-  <body>
-    <!-- START NAVBAR -->
-    <nav
-      class="w-full fixed bottom-0 bg-white py-2 border-t-border-gray border-t-2 px-4 lg:px-10 flex justify-between lg:py-4"
-    >
-      <img
-        src="./assets/img/logo.webp"
-        alt=""
-        width="24"
-        height="24"
-        class="mr-4"
-      />
-      <div
-        class="menu w-full absolute left-0 right-0 bg-white p-4 md:flex md:justify-between md:items-center md:static md:p-0"
-      >
-        <ul
-          class="flex flex-col md:flex-row md:justify-center gap-y-4 md:gap-y-0 md:gap-x-7"
-        >
-          <li>
-            <a href="#hero"> Home </a>
-          </li>
+  <body class="flex flex-col gap-8 pb-28 lg:gap-15 lg:pb-32">
+    <header class="site-nav">
+      <nav class="pointer-events-auto relative flex w-full items-center justify-between rounded-pill bg-white px-10 py-2 shadow-nav lg:w-auto lg:gap-12.5 lg:py-4">
+        <a href="#home"><img src="./assets/img/design/logo.webp" alt="Home" width="40" height="40" /></a>
+        <button type="button" class="menu-button cursor-pointer lg:hidden" aria-controls="menu" aria-expanded="false" aria-label="Menu">
+          <img src="./assets/img/design/menu.svg" alt="" width="28" height="28" />
+        </button>
+        <ul id="menu" class="absolute inset-x-0 bottom-full mb-2 hidden flex-col gap-1 rounded-panel bg-white p-3 shadow-nav lg:static lg:mb-0 lg:flex lg:flex-row lg:gap-4 lg:p-0 lg:shadow-none">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#process" class="nav-link">The Process</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#experience" class="nav-link">Job Experiences</a></li>
         </ul>
+      </nav>
+    </header>
 
-        <div class="flex gap-x-5 mt-4 md:mt-0">
-          <a href="mailto:muhammadariefnugraha77@gmail.com">
-            <i class="fa-regular fa-envelope"></i>
-          </a>
-
-          <a href="https://www.behance.net/arief_nugraha" target="_blank">
-            <i class="fa-brands fa-behance"></i>
-          </a>
-
-          <a href="https://www.dribbble.com/arief_nugraha">
-            <i class="fa-brands fa-dribbble"></i>
-          </a>
-        </div>
+    <section id="home" class="flex min-h-svh flex-col items-center justify-center gap-8 px-5 py-24 text-center">
+      <div class="flex flex-col items-center gap-5">
+        <h1 class="font-heading text-2xl font-bold leading-tight lg:text-3xl">
+          Everyone Deserves a <span class="block text-primary-main">Great Product Experience</span>
+        </h1>
+        <p class="max-w-text lg:text-xl">Whether you're starting from scratch or improving what you already have, I can help you create a product that looks great and feels even better to use</p>
       </div>
-
-      <button class="menu-button md:hidden" onclick="showMenu()">
-        <i class="fas fa-bars"></i>
-      </button>
-    </nav>
-    <!-- END NAVBAR -->
-
-    <section id="hero" class="p-5 lg:p-10">
-      <div
-        class="flex flex-col gap-y-4 mb-4 lg:gap-x-5 lg:gap-y-0 lg:flex-row lg:justify-between"
-      >
-        <div>
-          <p class="text-xs text-gray">Year</p>
-          <p class="mt-2">2024</p>
-        </div>
-        <div class="w-full md:w-4/12 mt-3 md:mt-0">
-          <p class="text-xs text-gray">Title</p>
-          <h1 class="font-bold text-2xl mt-2">
-            Improve The Experience When Waiting for Transjakarta
-          </h1>
-        </div>
-        <div class="w-full md:w-4/12">
-          <p class="text-xs text-gray">Description</p>
-
-          <p class="mt-2">
-            How to improve user experience while waiting for Transjakarta bus
-            with a simple feature
-          </p>
-        </div>
-        <div class="w-auto md:w-2/12">
-          <p class="text-xs text-gray">Link</p>
-          <a
-            href="https://www.behance.net/gallery/180323399/Boba-Point-Of-Sales-Dashboard"
-            target="_blank"
-            class="flex gap-x-2 items-center font-bold mt-2 text-right text-primary-main hover:text-primary-hover"
-          >
-            Read Case Study
-            <i class="fas fa-arrow-right" aria-hidden="true"></i>
-          </a>
-        </div>
-      </div>
-      <img
-        src="./assets/img/tije.webp"
-        alt="improve the experience when waiting for Transjakarta"
-        class="w-full h-auto"
-        width="1440"
-        height="650"
-      />
-    </section>
-
-    <section class="work flex flex-col pb-20 gap-y-5">
-      <div class="p-4 lg:p-10" style="background-color: #f4f4f4">
-        <div
-          class="flex flex-col gap-y-4 mb-4 lg:gap-x-5 lg:gap-y-0 lg:flex-row lg:justify-between"
-        >
-          <div
-            class="w-full lg:w-1/4 flex flex-col gap-y-4 md:gap-y-0 md:flex-row gap-x-5"
-          >
-            <div>
-              <p class="text-xs text-gray">Year</p>
-              <p class="mt-2">2024</p>
-            </div>
-
-            <div>
-              <p class="text-xs text-gray">Title</p>
-              <h2 class="font-bold text-2xl mt-2">The Mulia Hotel</h2>
-            </div>
-          </div>
-
-          <div class="w-full lg:w-3/4">
-            <p class="text-xs text-gray">Description</p>
-
-            <p class="mt-2">
-              Redesigning The Mulia Hotel website to increase reservation or
-              activity at the hotel
-            </p>
-          </div>
-        </div>
-        <img
-          src="./assets/img/the-mulia.webp"
-          alt="Boba Dashboard Admin"
-          class="w-full"
-          width="1920"
-          height="1080"
-        />
-      </div>
-
-      <div class="px-4 lg:px-10">
-        <div
-          class="flex flex-col gap-y-4 mb-4 lg:gap-x-5 lg:gap-y-0 lg:flex-row lg:justify-between"
-        >
-          <div class="w-full lg:w-1/3 flex flex-col md:flex-row gap-x-5">
-            <div>
-              <p class="text-xs text-gray">Year</p>
-              <p class="mt-2">2023</p>
-            </div>
-
-            <div class="mt-3 md:mt-0">
-              <p class="text-xs text-gray">Title</p>
-              <h2 class="font-bold text-2xl mt-2">Boba Dashboard Admin</h2>
-            </div>
-          </div>
-
-          <div class="w-full lg:w-1/3">
-            <p class="text-xs text-gray">Description</p>
-
-            <p class="mt-2">
-              Boba is point of sales application to help restaurant manage
-              orders, customers, inventories, menu, and view statistics about
-              sales in just one app
-            </p>
-          </div>
-
-          <div>
-            <p class="text-xs text-gray">Link</p>
-            <a
-              href="https://www.behance.net/gallery/180323399/Boba-Point-Of-Sales-Dashboard"
-              target="_blank"
-              class="flex gap-x-2 items-center font-bold mt-2 text-right text-primary-main hover:text-primary-hover"
-            >
-              View All Screen
-              <i class="fas fa-arrow-right"></i>
-            </a>
-          </div>
-        </div>
-        <img
-          src="./assets/img/boba-dashboard.webp"
-          alt="Boba Dashboard Admin"
-          class="w-full"
-          width="1920"
-          height="1080"
-        />
+      <div class="flex w-full flex-col gap-4 lg:w-auto lg:flex-row lg:gap-6">
+        <a href="#projects" class="button-pill bg-primary-main text-white hover:bg-primary-press">See My Work</a>
+        <a href="#about" class="button-pill text-primary-main hover:bg-primary-surface">About Me</a>
       </div>
     </section>
 
-    <script
-      src="https://kit.fontawesome.com/34148b8870.js"
-      crossorigin="anonymous"
-    ></script>
+    <section id="about" class="px-5">
+      <div class="mx-auto flex max-w-content flex-col gap-4">
+        <h2 class="text-lg font-bold">Hi there, I'm Arief.</h2>
+        <p>I'm a UI/UX Designer and UI Engineer with 4 years of experience across the media, finance, and CRM industries. I believe every product deserves to offer a great experience.</p>
+        <p>That's why I put user research first. By understanding what people struggle with, I design simpler flows that help them solve problems and reach their goals faster.</p>
+      </div>
+    </section>
+
+    <section id="process" class="border-y border-primary-border px-5">
+      <div class="mx-auto max-w-content border-x border-primary-border pt-5">
+        <h2 class="section-title mb-4 px-10">The Process</h2>
+        <ol class="grid border-t border-primary-border lg:-mb-px lg:grid-cols-3">
+          <li class="process-card">
+            <h3>Understanding the Brief</h3>
+            <p>I align with stakeholders on the problems, goals, and expectations</p>
+          </li>
+          <li class="process-card">
+            <h3>Research</h3>
+            <p>I dig into user problems, study competitors' strengths and weaknesses, and write user stories</p>
+          </li>
+          <li class="process-card">
+            <h3>Ideate</h3>
+            <p>I turn research findings into ideas and pick the solution that best fits the problem</p>
+          </li>
+          <li class="process-card">
+            <h3>Design</h3>
+            <p>I translate the chosen solution into interface mockups</p>
+          </li>
+          <li class="process-card">
+            <h3>Prototype</h3>
+            <p>I build clickable prototypes so people can try key use cases before development</p>
+          </li>
+          <li class="process-card">
+            <h3>Test &amp; Iterate</h3>
+            <p>I gather feedback on the prototype and refine the design</p>
+          </li>
+          <li class="process-card">
+            <h3>Build</h3>
+            <p>I turn the final design into code using HTML, CSS, and JavaScript</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="projects" class="border-y border-primary-border px-5">
+      <div class="mx-auto flex max-w-content flex-col gap-4 pt-5">
+        <h2 class="section-title">Projects</h2>
+        <article class="project">
+          <picture>
+            <source media="(min-width: 64rem)" srcset="./assets/img/design/project-prambors.webp" width="1360" height="754" />
+            <img src="./assets/img/design/project-prambors-mobile.webp" alt="Redesigning Prambors App" width="640" height="428" loading="lazy" />
+          </picture>
+          <div class="flex flex-col gap-4">
+            <div>
+              <h3>Redesigning Prambors App</h3>
+              <p class="project-info"><span>2021</span><img src="./assets/img/design/dot.svg" alt="" width="5" height="5" /><span>Mobile App</span></p>
+            </div>
+            <p>Redesigning the Prambors app with a fresh interface and new features, from news and podcasts to videos and account management, to encourage more people to tune in through the app.</p>
+            <button type="button" class="project-link cursor-pointer" data-dialog="case-prambors" aria-haspopup="dialog">View Case Study</button>
+          </div>
+        </article>
+        <article class="project">
+          <picture>
+            <source media="(min-width: 64rem)" srcset="./assets/img/design/project-transjakarta.webp" width="1360" height="754" />
+            <img src="./assets/img/design/project-transjakarta-mobile.webp" alt="Improve The Experience When Waiting For Transjakarta" width="640" height="428" loading="lazy" />
+          </picture>
+          <div class="flex flex-col gap-4">
+            <div>
+              <h3>Improve The Experience When Waiting For Transjakarta</h3>
+              <p class="project-info"><span>2024</span><img src="./assets/img/design/dot.svg" alt="" width="5" height="5" /><span>Mobile App</span></p>
+            </div>
+            <p>Redesigning how TransJakarta riders wait at the shelter, adding a feature that shows whether the next bus is regular or women-only, so passengers know what's coming and don't miss the right bus.</p>
+            <a href="https://www.behance.net/arief_nugraha" target="_blank" rel="noopener" class="project-link">View Case Study</a>
+          </div>
+        </article>
+        <article class="project">
+          <picture>
+            <source media="(min-width: 64rem)" srcset="./assets/img/design/project-uob.webp" width="1360" height="754" />
+            <img src="./assets/img/design/project-uob-mobile.webp" alt="UOB Economy Outlook 2022" width="640" height="354" loading="lazy" />
+          </picture>
+          <div class="flex flex-col gap-4">
+            <div>
+              <h3>UOB Economy Outlook 2022</h3>
+              <p class="project-info"><span>2021</span><img src="./assets/img/design/dot.svg" alt="" width="5" height="5" /><span>Landing Page</span></p>
+            </div>
+            <p>Designing an invitation-only landing page for UOB Economic Outlook 2022, helping management level guests in the banking industry register, watch the sessions, and read speaker insights.</p>
+            <a href="https://www.behance.net/arief_nugraha" target="_blank" rel="noopener" class="project-link">View Case Study</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills" class="px-5">
+      <div class="mx-auto flex max-w-content flex-col gap-4">
+        <h2 class="section-title">Skills</h2>
+        <ul class="grid grid-cols-2 border-t border-l border-primary-border lg:grid-cols-5">
+          <li class="skill">Figma</li>
+          <li class="skill">User Research</li>
+          <li class="skill">Wireframing</li>
+          <li class="skill">Prototyping</li>
+          <li class="skill">Design System</li>
+          <li class="skill">HTML</li>
+          <li class="skill">CSS</li>
+          <li class="skill">Bootstrap</li>
+          <li class="skill">Tailwind CSS</li>
+          <li class="skill">Javascript</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="experience" class="border-y border-primary-border lg:px-5">
+      <div class="mx-auto flex max-w-content flex-col gap-8 border-x border-primary-border pt-5">
+        <h2 class="section-title px-10">Job Experiences</h2>
+        <article class="job">
+          <img src="./assets/img/design/company-barantum.webp" alt="" width="40" height="40" loading="lazy" />
+          <div class="flex flex-col gap-4">
+            <div>
+              <h3>UI/UX Designer &amp; UI Engineer</h3>
+              <div class="job-meta">
+                <p>Barantum</p>
+                <p>Oct 2023 - Present · 3 yrs 2 mos<br />Jakarta, Indonesia</p>
+              </div>
+            </div>
+            <div class="job-detail">
+              <ul>
+                <li>Slicing design into code with responsive design</li>
+                <li>Improving page speed by eliminating bugs and issues reported by Google Page Speed Insight</li>
+                <li>Fix bugs and issues found related to the layout or style of the website</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+        <article class="job">
+          <img src="./assets/img/design/company-virtualflex.webp" alt="" width="40" height="40" loading="lazy" />
+          <div class="flex flex-col gap-4">
+            <div>
+              <h3>Web Designer</h3>
+              <div class="job-meta">
+                <p>Virtualflex Sdn Bhd</p>
+                <p>Sep 2022 - Jun 2023 · 10 mos<br />Malaysia · Remote</p>
+              </div>
+            </div>
+            <div class="job-detail">
+              <p>Designed and optimized websites and product experiences for Virtualflex and its KA$H fintech brands (KA$H and KA$Hplus).</p>
+              <ul>
+                <li>Redesigned three websites (virtualflex.com.my, kashplus.com.my, live.kash.my) with a fresh look, clearer navigation, faster load times, and better SEO, making it easier for users to find information and get support.</li>
+                <li>Conducted user research and a competitive audit for the KA$Hplus app to identify weaknesses and improvement opportunities.</li>
+                <li>Designed new features for the KA$Hplus app based on research findings.</li>
+                <li>Designed and coded responsive HTML email templates for promotional newsletters.</li>
+                <li>Collaborated with marketing on design and content.</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+        <article class="job">
+          <img src="./assets/img/design/company-kontan.webp" alt="" width="40" height="40" loading="lazy" />
+          <div class="flex flex-col gap-4">
+            <div>
+              <h3>UI Engineer</h3>
+              <div class="job-meta">
+                <p>Kontan</p>
+                <p>May 2022 - Aug 2022 · 4 mos<br />Jakarta, Indonesia</p>
+              </div>
+            </div>
+            <div class="job-detail">
+              <ul>
+                <li>Slicing design into code with responsive design</li>
+                <li>Improving page speed by eliminating bugs and issues reported by Google Page Speed Insight</li>
+                <li>Fix bugs and issues found related to the layout or style of the website</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+        <article class="job">
+          <img src="./assets/img/design/company-medcom.webp" alt="" width="40" height="40" loading="lazy" />
+          <div class="flex flex-col gap-4">
+            <div>
+              <h3>Web Designer</h3>
+              <div class="job-meta">
+                <p>medcom.id</p>
+                <p>Nov 2020 - May 2022 · 1 yr 7 mos<br />Jakarta, Indonesia</p>
+              </div>
+            </div>
+            <div class="job-detail">
+              <ul>
+                <li>Make a design with a better experience to help users easy in the website</li>
+                <li>Designing a website using Figma</li>
+                <li>Slicing website using HTML, CSS, and Javascript with a good web vital score and responsive</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <footer class="px-5">
+      <div class="mx-auto flex max-w-content flex-col gap-5 rounded-panel bg-primary-main p-10 text-white lg:flex-row lg:items-center lg:justify-between">
+        <div class="flex max-w-cta flex-col gap-4">
+          <h2 class="font-heading text-xl font-bold leading-tight lg:text-2xl">Lets Work Together</h2>
+          <p>Open to UI/UX design and UI engineering opportunities across media, finance, and CRM. Let's talk about your next project.</p>
+        </div>
+        <div class="flex flex-col gap-4 lg:flex-row">
+          <a href="mailto:muhammadariefnugraha77@gmail.com" class="button-cta bg-white text-primary-main hover:bg-primary-surface">Email Me</a>
+          <a href="https://wa.me/62895386891211" target="_blank" rel="noopener" class="button-cta bg-whatsapp text-white hover:opacity-90">Chat on WhatsApp</a>
+        </div>
+      </div>
+    </footer>
+
+    <dialog id="case-prambors" class="case-dialog" aria-labelledby="case-prambors-title" data-lenis-prevent>
+      <div>
+      <header class="sticky top-0 z-10 flex items-center gap-2.5 border-b border-primary-border bg-white p-5">
+        <h2 id="case-prambors-title" class="flex-1 text-xl font-bold">Redesigning Prambors App</h2>
+        <form method="dialog">
+          <button class="flex size-10 cursor-pointer items-center justify-center rounded-button bg-primary-surface" aria-label="Close">
+            <img src="./assets/img/design/prambors/close.svg" alt="" width="24" height="24" loading="lazy" class="size-6" />
+          </button>
+        </form>
+      </header>
+      <img src="./assets/img/design/prambors/hero.webp" alt="Redesigned Prambors app" width="2400" height="1154" loading="lazy" class="h-auto w-full" />
+      <div class="mx-auto flex max-w-case flex-col gap-5 px-5 py-10 text-sm">
+<section class="case-block">
+<h3>Background</h3>
+<p>Prambors aimed to expand its mobile presence by introducing multimedia features—including on-demand podcasts, curated news, and video streaming. This project delivered a complete UI/UX overhaul to elevate the listening experience while reinforcing Prambors' vibrant, youth-centric brand identity.</p>
+</section>
+<section class="case-block">
+<h3>Timeline</h3>
+<p>1 Week</p>
+</section>
+<section class="case-block">
+<h3>My Role</h3>
+<ul><li>Conducted competitive analysis &amp; market benchmarking</li><li>Analyzed target user behaviors and listening habits</li><li>Designed high-fidelity UI mockups and visual assets</li></ul>
+</section>
+<section class="case-block">
+<h3>Research Process</h3>
+<p>To understand what wasn't working, I looked into user complaints about the Prambors app on the App Store and Google Play.</p>
+<p>I also studied direct and indirect competitors, including Spotify, Noice, and YouTube. I explored how they handle similar features and user flows, then identified each app's strengths and weaknesses to find opportunities for Prambors.</p>
+<h4>Competitor Analysis</h4>
+<h4 class="flex items-center gap-2"><img src="./assets/img/design/prambors/spotify.webp" alt="" width="1600" height="1600" loading="lazy" class="h-8 w-auto" />Spotify</h4>
+<ul><li>Offers Google and Apple sign-in during account creation</li><li>Asks new users to pick their favorite genres after registration</li><li>Studied for its UI and how users get to music and podcasts</li></ul>
+<h4 class="flex items-center gap-2"><img src="./assets/img/design/prambors/noice.webp" alt="" width="400" height="400" loading="lazy" class="h-8 w-auto" />Noice</h4>
+<ul><li>Offers Google and Apple sign-in during account creation</li><li>Asks new users to pick their favorite genres after registration</li><li>Studied for its UI and how users get to music and podcasts</li></ul>
+<h4 class="flex items-center gap-2"><img src="./assets/img/design/prambors/youtube.webp" alt="" width="1600" height="1120" loading="lazy" class="h-8 w-auto" />Youtube</h4>
+<ul><li>Studied how users moved through the video viewing flow</li><li>Explored how comments fit into the watching experience</li><li>Observed how users engaged in conversations around a video</li><li>Used these insights as a reference for the video experience in Prambors</li></ul>
+<p>In the end, I combined what I learned from Spotify, Noice, and YouTube with the complaints gathered from various Prambors users. Rather than copying any single app, I used the competitor research as a reference and the user complaints as a guide to what needed to improve.</p>
+<p>By bringing these insights together, I aimed to create the most ideal experience for users: one that felt cohesive, comfortable, and relevant to their needs.</p>
+</section>
+<section class="case-block">
+<h3>Ideate Process</h3>
+<p>I used the research as a starting point to explore ideas for the new Prambors experience. The aim was to find a suitable way to bring radio streaming, news, podcasts, videos, and account management together in one app.</p>
+<h4>Exploration Areas</h4>
+<ul><li><strong>Radio:</strong> Making streaming more inviting as new features were added</li><li><strong>Account:</strong> Looking at Google and Apple sign-in, plus registration forms</li><li><strong>Personalization:</strong> Learning from genre selection on Spotify and Noice</li><li><strong>Podcasts:</strong> Using Spotify and Noice as references for the listening experience</li><li><strong>Video:</strong> Studying YouTube's viewing flow and comments</li></ul>
+<p>I then combined the relevant insights into a direction intended to feel cohesive, comfortable, and suited to users' needs.</p>
+</section>
+<section class="case-block">
+<h3>Design Process</h3>
+<p>After exploring ideas, I turned them into a mobile experience that brings radio, podcasts, videos, news, and events into one app. Prambors' signature yellow stands out against dark backgrounds, keeping the brand present while highlighting key actions.</p>
+<h4>Getting Started</h4>
+<p>New users can sign in with Facebook, Google, Apple, or email. The account flow also covers registration, verification, password recovery, and profile editing. An interest screen lets users choose topics such as news, entertainment, music, and lifestyle.</p>
+<img src="./assets/img/design/prambors/getting-started.webp" alt="Sign in, registration, and interest screens" width="1600" height="2856" loading="lazy" class="h-auto w-full" />
+<h4>Home</h4>
+<p>The home screen works as a gateway to Prambors content. It features highlighted stories, events, the latest posts, top charts, shows, podcasts, videos, and the DJs and crew. Bottom navigation provides direct access to News, Radio, Home, Podcast, and Video.</p>
+<img src="./assets/img/design/prambors/home.webp" alt="Home screens" width="1600" height="2856" loading="lazy" class="h-auto w-full" />
+<h4>Live Radio</h4>
+<p>The radio player puts the cover art, song title, artist, and play button at the center. A share button sits below, creating a focused listening screen with few distractions.</p>
+<img src="./assets/img/design/prambors/radio.webp" alt="Live radio player screens" width="1600" height="1890" loading="lazy" class="h-auto w-full" />
+<h4>Podcast</h4>
+<p>The episode player includes progress tracking, playback speed, skip controls, and sharing. Episode details, tags, and comments appear below, so listeners can learn more and join the conversation.</p>
+<img src="./assets/img/design/prambors/podcast.webp" alt="Podcast screens" width="1600" height="2818" loading="lazy" class="h-auto w-full" />
+<h4>Video and News</h4>
+<p>Video pages combine the player, description, tags, comments, and recommendations. News is organized by category, with detail pages that offer sharing, comments, and related articles.</p>
+<img src="./assets/img/design/prambors/video-news.webp" alt="Video and news screens" width="1206" height="4096" loading="lazy" class="h-auto w-full" />
+<h4>Search</h4>
+<p>Users can browse categories and filter search results by video, podcast, news, or event.</p>
+<img src="./assets/img/design/prambors/search.webp" alt="Search screens" width="1561" height="4096" loading="lazy" class="h-auto w-full" />
+</section>
+<section class="case-block">
+<h3>Design System</h3>
+<p>I built a design system to keep the Prambors experience consistent across screens and across light and dark modes.</p>
+<h4>Colors</h4>
+<img src="./assets/img/design/prambors/colors.webp" alt="Color palette" width="1600" height="1034" loading="lazy" class="h-auto w-full" />
+<h4>Typography</h4>
+<img src="./assets/img/design/prambors/typography.webp" alt="Typography" width="1600" height="1034" loading="lazy" class="h-auto w-full" />
+<h4>Components</h4>
+<div class="case-panel">
+<div><h4>Navigation</h4><p>Top bars navigation</p></div>
+<img src="./assets/img/design/prambors/nav-top.webp" alt="Top navigation bars" width="1600" height="206" loading="lazy" class="h-auto w-full" />
+<p>Bottom bars navigation</p>
+<img src="./assets/img/design/prambors/nav-bottom.webp" alt="Bottom navigation bars" width="1600" height="918" loading="lazy" class="h-auto w-full" />
+</div>
+<div class="case-panel">
+<div><h4>Buttons</h4><p>Buttons, icon buttons, and play and pause controls</p></div>
+<img src="./assets/img/design/prambors/buttons.webp" alt="Buttons" width="1436" height="352" loading="lazy" class="h-auto w-full" />
+<p>With Icon</p>
+<img src="./assets/img/design/prambors/buttons-icon.webp" alt="Buttons with icons" width="1436" height="336" loading="lazy" class="h-auto w-full" />
+</div>
+<div class="case-panel">
+<div><h4>Icons</h4><p>A shared set for navigation, playback, and sharing</p></div>
+<img src="./assets/img/design/prambors/icons.svg" alt="Icon set" width="718" height="216" loading="lazy" class="h-auto max-w-full" />
+</div>
+<div class="case-panel">
+<h4>Contents</h4>
+<div class="grid items-start gap-5 text-center text-base sm:grid-cols-2 sm:gap-x-15">
+<figure class="flex flex-col gap-3"><img src="./assets/img/design/prambors/content-dark-1.webp" alt="Content components, dark mode" width="600" height="566" loading="lazy" class="h-auto w-full" /><figcaption>Dark Mode</figcaption></figure>
+<figure class="flex flex-col gap-3"><img src="./assets/img/design/prambors/content-light-1.webp" alt="Content components, light mode" width="600" height="566" loading="lazy" class="h-auto w-full" /><figcaption>Light Mode</figcaption></figure>
+</div>
+<div class="grid items-start gap-5 text-center text-base sm:grid-cols-2 sm:gap-x-15">
+<figure class="flex flex-col gap-3"><img src="./assets/img/design/prambors/content-dark-2.webp" alt="Content components, dark mode" width="602" height="486" loading="lazy" class="h-auto w-full" /><figcaption>Dark Mode</figcaption></figure>
+<figure class="flex flex-col gap-3"><img src="./assets/img/design/prambors/content-light-2.webp" alt="Content components, light mode" width="602" height="404" loading="lazy" class="h-auto w-full" /><figcaption>Light Mode</figcaption></figure>
+</div>
+</div>
+</section>
+<section class="case-block">
+<h3>Final Thoughts</h3>
+<p>I completed the whole process, from understanding the brief to the final design, in just one week. In the end, <strong>the app was released with my design</strong>.</p>
+</section>
+<section class="case-block">
+<h3>Challenges</h3>
+<p>The hardest part was the tight timeline. I had to move through the entire process quickly while still creating a flow that worked well for users. Despite the pressure, everything came together successfully.</p>
+</section>
+<section class="case-block">
+<h3>What I Learn</h3>
+<p>I learned how to build consistent light and dark modes, and I successfully applied both to the app. It showed me how important it is to keep the experience familiar when the appearance changes.</p>
+</section>
+      </div>
+      </div>
+    </dialog>
+
+    <script src="https://unpkg.com/lenis@1.3.11/dist/lenis.min.js"></script>
     <script>
-      function showMenu() {
-        let dropdownMenu = document.querySelector("nav .menu");
+      const button = document.querySelector(".menu-button");
+      const menu = document.getElementById("menu");
 
-        console.log(dropdownMenu);
-        dropdownMenu.classList.contains("show")
-          ? dropdownMenu.classList.remove("show")
-          : dropdownMenu.classList.add("show");
+      function setMenu(open) {
+        menu.classList.toggle("hidden", !open);
+        menu.classList.toggle("flex", open);
+        button.setAttribute("aria-expanded", String(open));
       }
+
+      button.addEventListener("click", () => setMenu(menu.classList.contains("hidden")));
+      menu.addEventListener("click", (event) => {
+        if (event.target.closest("a")) setMenu(false);
+      });
+
+      // Marks the link of the section that crosses the middle of the screen.
+      const links = menu.querySelectorAll("a");
+      const spy = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (!entry.isIntersecting) return;
+            links.forEach((link) => {
+              if (link.hash === "#" + entry.target.id) link.setAttribute("aria-current", "location");
+              else link.removeAttribute("aria-current");
+            });
+          });
+        },
+        { rootMargin: "-50% 0px -50% 0px" },
+      );
+      links.forEach((link) => spy.observe(document.querySelector(link.hash)));
+
+      // Navbar slides away while the page scrolls and returns once scrolling stops.
+      const siteNav = document.querySelector(".site-nav");
+      let scrollTimer;
+
+      window.addEventListener(
+        "scroll",
+        () => {
+          setMenu(false);
+          siteNav.classList.add("is-hidden");
+          clearTimeout(scrollTimer);
+          scrollTimer = setTimeout(() => siteNav.classList.remove("is-hidden"), 250);
+        },
+        { passive: true },
+      );
+
+      // Smooth scrolling. Skipped for reduced motion, or if the library fails to load.
+      const smooth = window.Lenis && !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      if (smooth) new Lenis({ autoRaf: true, anchors: true });
+
+      const dialogScrollers = new Map();
+
+      document.querySelectorAll("[data-dialog]").forEach((trigger) => {
+        trigger.addEventListener("click", () => {
+          const dialog = document.getElementById(trigger.dataset.dialog);
+          dialog.showModal();
+          dialog.scrollTop = 0;
+          if (!smooth) return;
+          if (!dialogScrollers.has(dialog)) {
+            dialogScrollers.set(dialog, new Lenis({ wrapper: dialog, content: dialog.firstElementChild, autoRaf: true }));
+          }
+          const scroller = dialogScrollers.get(dialog);
+          scroller.resize();
+          scroller.scrollTo(0, { immediate: true, force: true });
+        });
+      });
     </script>
   </body>
 </html>

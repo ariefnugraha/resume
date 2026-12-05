@@ -1,27 +1,152 @@
-@import 'tailwindcss';
+/* Only index.html is scanned, so the build contains no unused utilities. */
+@import 'tailwindcss' source(none);
+@source '../index.html';
 
+/* Design tokens from Figma. Each namespace is reset so only these values exist. */
 @theme {
   --color-*: initial;
-  --color-primary-surface: #cfd6e0;
-  --color-primary-border: #b0bbcb;
   --color-primary-main: #113263;
-  --color-primary-hover: #0b2142;
-  --color-black: #121212;
+  --color-primary-press: #061121;
+  --color-primary-border: #b0bbcb;
+  --color-primary-surface: #cfd6e0;
+  --color-muted: #595959;
+  --color-surface-muted: #ecebeb;
+  --color-whatsapp: #25b36b;
   --color-white: #fff;
-  --color-gray: #818181;
-  --color-border-gray: #ececec;
 
   --font-*: initial;
-  --font-sans: Satoshi, sans-serif;
-  --font-clash-display: Clash Display, sans-serif;
+  --font-sans: 'Open Sans', sans-serif;
+  --font-heading: Satoshi, sans-serif;
+
+  --text-*: initial;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.25rem;
+  --text-xl: 1.5rem;
+  --text-2xl: 2rem;
+  --text-3xl: 3.75rem;
+
+  --leading-*: initial;
+  --leading-tight: 1.2;
+  --leading-normal: 1.6;
+
+  --radius-*: initial;
+  --radius-button: 0.5rem;
+  --radius-card: 1rem;
+  --radius-panel: 1.25rem;
+  --radius-pill: 100px;
+
+  --shadow-*: initial;
+  --shadow-nav: 0 0 4px 0 rgb(0 0 0 / 0.04), 0 8px 16px 0 rgb(0 0 0 / 0.08);
+
+  --ease-*: initial;
+  --ease-smooth: cubic-bezier(0.22, 1, 0.36, 1);
+
+  --container-*: initial;
+  --container-text: 61rem;
+  --container-content: 75rem;
+  --container-cta: 31.25rem;
+  --container-case: 52.5rem;
 }
 
-body {
-  scroll-behavior: smooth;
+@layer base {
+  html {
+    scrollbar-gutter: stable;
+  }
+  html:has(dialog[open]) {
+    overflow: hidden;
+  }
+  body {
+    @apply bg-white text-base leading-normal text-primary-press;
+  }
 }
-nav .menu {
-    @apply transition-all bottom-[-200px];
-}
-nav .menu.show {
-    @apply transition-all bottom-[43px];
+
+/* Patterns repeated across sections */
+@layer components {
+  .site-nav {
+    @apply pointer-events-none fixed inset-x-0 bottom-0 z-20 flex justify-center p-5 transition-[translate,opacity] duration-500 ease-smooth motion-reduce:transition-none;
+  }
+  /* Keyboard users keep the navbar while it has focus */
+  .site-nav.is-hidden:not(:has(:focus-visible)) {
+    @apply translate-y-full opacity-0;
+  }
+  .nav-link {
+    @apply block rounded-pill px-3 py-1 transition-colors duration-300 hover:text-primary-main aria-[current]:bg-primary-surface aria-[current]:text-primary-main;
+  }
+  .section-title {
+    @apply font-heading text-xl font-bold text-primary-main;
+  }
+  .button-pill {
+    @apply w-full rounded-pill border border-primary-main px-5 py-3 text-center font-bold lg:w-62 lg:py-4 lg:text-lg;
+  }
+  .button-cta {
+    @apply rounded-button px-6 py-3 text-center font-semibold;
+  }
+  .process-card {
+    @apply flex flex-col gap-2.5 border-b border-primary-border px-4 py-2 font-heading last:border-b-0 lg:border-r lg:px-10 lg:py-5 lg:last:border-b lg:nth-[3n]:border-r-0;
+  }
+  .process-card h3 {
+    @apply text-lg font-bold text-primary-main;
+  }
+  .skill {
+    @apply flex items-end justify-center border-r border-b border-primary-border p-5 text-center font-semibold text-primary-main;
+  }
+  .project {
+    @apply flex flex-col gap-4 border-b border-primary-border pb-10 last:border-b-0 lg:flex-row lg:items-center lg:gap-10;
+  }
+  .project picture {
+    @apply shrink-0 lg:w-[56.667%];
+  }
+  .project img {
+    @apply h-auto w-full rounded-card;
+  }
+  .project h3 {
+    @apply text-lg font-bold;
+  }
+  .project-info {
+    @apply mt-1 flex items-center gap-3 text-sm;
+  }
+  .project-link {
+    @apply self-start font-bold text-primary-main hover:underline;
+  }
+  .job {
+    @apply flex flex-col items-start gap-4 border-b border-primary-border px-5 pb-5 last:border-b-0 lg:flex-row lg:px-10;
+  }
+  .job h3 {
+    @apply font-bold;
+  }
+  .job-meta {
+    @apply mt-1 flex flex-col gap-1 text-sm text-muted;
+  }
+  .job-detail {
+    @apply flex flex-col gap-4 text-sm text-primary-main;
+  }
+  .job-detail ul {
+    @apply list-disc ps-5;
+  }
+  /* Slides up and fades in on open, reverses on close */
+  .case-dialog {
+    @apply m-0 h-dvh max-h-none w-full max-w-none translate-y-12 overflow-y-auto overscroll-contain bg-white text-primary-press opacity-0 transition-[translate,opacity,display,overlay] transition-discrete duration-500 ease-smooth motion-reduce:transition-none;
+  }
+  .case-dialog[open] {
+    @apply translate-y-0 opacity-100;
+    @starting-style {
+      @apply translate-y-12 opacity-0;
+    }
+  }
+  .case-block {
+    @apply flex flex-col gap-4;
+  }
+  .case-block h3 {
+    @apply text-lg font-semibold;
+  }
+  .case-block h4 {
+    @apply text-base font-bold;
+  }
+  .case-block ul {
+    @apply list-disc ps-5;
+  }
+  .case-panel {
+    @apply flex flex-col gap-5 rounded-button border border-primary-border bg-surface-muted p-5 text-base lg:p-10;
+  }
 }
